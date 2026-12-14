@@ -30,27 +30,27 @@
     "semantic_hash": ""
   },
   "vite.config.ts": {
-    "mtime": 1794336268.0,
-    "seen": 1794336387.0622091,
-    "ast_hash": "18e56836ffd9dc5349f977c08ec9fccb",
+    "mtime": 1797253764.0,
+    "seen": 1797253800.3651395,
+    "ast_hash": "6f23325edfa7ec63466623800adb38e1",
     "semantic_hash": ""
   },
   "CLAUDE.md": {
-    "mtime": 1794343152.0,
-    "seen": 1794343212.120241,
-    "ast_hash": "90845aaffddafd5ecc08cea03a61c944",
+    "mtime": 1797253764.0,
+    "seen": 1797253800.365142,
+    "ast_hash": "e882f702b15091f9fcc8f9a2bb21a2b7",
     "semantic_hash": ""
   },
   "README.md": {
-    "mtime": 1794343152.0,
-    "seen": 1794343212.1202443,
-    "ast_hash": "6a2a69742b01c30f13a6d531e250b454",
+    "mtime": 1797253764.0,
+    "seen": 1797253800.3651466,
+    "ast_hash": "1fe6bb58bb092928c62606f3f3f7330b",
     "semantic_hash": ""
   },
   "index.html": {
-    "mtime": 1794332054.0,
-    "seen": 1794332086.8708932,
-    "ast_hash": "03bf7b34b1746d5b49521927da679ba6",
+    "mtime": 1797253764.0,
+    "seen": 1797253800.3651543,
+    "ast_hash": "ae813ad9fdcfa1100e6f6ac5bb10fdef",
     "semantic_hash": ""
   },
   ".claude/launch.json": {
@@ -138,21 +138,21 @@
     "semantic_hash": ""
   },
   "admin.html": {
-    "mtime": 1794336198.0,
-    "seen": 1794336387.0622156,
-    "ast_hash": "17e0b3048be913c133640c8c5247208d",
+    "mtime": 1797253764.0,
+    "seen": 1797253800.3651483,
+    "ast_hash": "b62af3e9676b8fc0dca7b047c96da93a",
     "semantic_hash": ""
   },
   "archiv.html": {
-    "mtime": 1794333680.0,
-    "seen": 1794333717.8162322,
-    "ast_hash": "ef7a4405db8651980157f6923bcab4af",
+    "mtime": 1797253764.0,
+    "seen": 1797253800.3651502,
+    "ast_hash": "791e67a5a20b896c0db136374af55388",
     "semantic_hash": ""
   },
   "mitglieder.html": {
-    "mtime": 1794333680.0,
-    "seen": 1794333717.8162358,
-    "ast_hash": "5338bb879e425b34f7a844f3b8c91de6",
+    "mtime": 1797253764.0,
+    "seen": 1797253800.3651562,
+    "ast_hash": "9f3e2bd37b87c33b3890de45b8a0e8b2",
     "semantic_hash": ""
   },
   "src/assets/logos/logo-dark.png": {
@@ -180,9 +180,9 @@
     "semantic_hash": ""
   },
   "stueck.html": {
-    "mtime": 1794333680.0,
-    "seen": 1794333717.8162372,
-    "ast_hash": "2dc1a35fd386dd52e10eec2186eb1ce7",
+    "mtime": 1797253764.0,
+    "seen": 1797253800.365158,
+    "ast_hash": "1fb1dfbe1de6bb42757d171fae9afe22",
     "semantic_hash": ""
   },
   "src/lib/effects.ts": {
@@ -243,6 +243,12 @@
     "mtime": 1794336380.0,
     "seen": 1794336387.062212,
     "ast_hash": "7522ed6c3faa73d78fd2a3ab38009b78",
+    "semantic_hash": ""
+  },
+  "impressum.html": {
+    "mtime": 1797253764.0,
+    "seen": 1797253800.3651524,
+    "ast_hash": "2f3cb73467f235950cb9dd70e4b4985c",
     "semantic_hash": ""
   },
   "package-lock.json": {

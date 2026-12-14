@@ -1303,16 +1303,6 @@ html.curtain-in::after {
   list-style: none;
 }
 
-/* Impressum unter „Kontakt“ */
-.site-footer ul + h2 {
-  margin-top: 1.75rem;
-}
-
-.site-footer address {
-  font-style: normal;
-  overflow-wrap: anywhere;
-}
-
 .site-footer li + li {
   margin-top: 0.4rem;
 }
@@ -1882,5 +1872,44 @@ html.curtain-in::after {
 @media (max-width: 720px) {
   .site-nav a {
     font-size: 1.15rem;
+  }
+}
+
+/* Impressum */
+.imprint {
+  max-width: 46rem;
+  margin: 0;
+}
+
+.imprint > div {
+  display: grid;
+  gap: 0.2rem 2rem;
+  padding: 1.1rem 0;
+  border-bottom: 1px solid #e2e2e2;
+}
+
+.imprint dt {
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: var(--red);
+  text-transform: uppercase;
+}
+
+.imprint dd {
+  margin: 0;
+  font-size: 1.15rem;
+}
+
+.imprint a {
+  text-decoration-color: var(--red);
+  text-underline-offset: 3px;
+}
+
+@media (min-width: 600px) {
+  .imprint > div {
+    grid-template-columns: 10rem 1fr;
+    align-items: baseline;
   }
 }

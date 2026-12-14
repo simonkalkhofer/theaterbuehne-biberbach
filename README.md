@@ -8,6 +8,7 @@ Vereinswebseite der Theaterbühne Biberbach. Multi-Page-Website (fünf echte HTM
 | `mitglieder.html` | Vorstand (Foto, Name, Funktion, Kontakt) und Mitglieder (Foto, Name) |
 | `archiv.html` | Timeline aller Theaterstücke (Übersicht: nur Jahr + Titel) |
 | `stueck.html?id=…` | Detailseite eines Stücks: Text, Besetzung & Team, Bildergalerie mit Großansicht |
+| `impressum.html` | Impressum: Vereinsname, Adresse, ZVR, E-Mail |
 | `admin.html` | Passwortgeschützte Verwaltung (Link nur im Footer) |
 
 ## Entwicklung

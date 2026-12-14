@@ -55,9 +55,10 @@ Neue Skills nur nach SkillSpector-Prüfung laut `G:\Claude\CLAUDE.md`.
 
 ## Aufbau
 
-- `index.html`, `mitglieder.html`, `archiv.html`, `stueck.html`, `admin.html` – je eine echte Seite im Projektordner.
-  Kopf-/Fußzeile und das Inline-Skript für den Vorhang stehen in **jeder** HTML-Datei → Änderungen in allen fünf machen!
+- `index.html`, `mitglieder.html`, `archiv.html`, `stueck.html`, `impressum.html`, `admin.html` – je eine echte Seite im Projektordner.
+  Kopf-/Fußzeile und das Inline-Skript für den Vorhang stehen in **jeder** HTML-Datei → Änderungen in allen sechs machen!
 - `stueck.html?id=<Stück-ID>` – Detailseite: Text + Bildergalerie + Lightbox (erst hier geladen, nicht in der Übersicht)
+- `impressum.html` – nur statischer Text, lädt direkt `src/common.ts`; Link in der Fußzeile unter „Kontakt“
 - `src/pages/<seite>.ts` – Skript je Seite; `src/common.ts` – gemeinsam (Lenis, Navigation, Reveal, Effekte)
 - `src/lib/effects.ts` – Vorhang-Seitenübergang + SplitText-Überschriften (`data-split` am `<h1>/<h2>`)
 - `src/lib/stage.ts` – Miniatur-Theater im Hero (Canvas); Vorhang über `curtain.open` (0–1) per GSAP steuerbar

@@ -18,6 +18,7 @@ export default defineConfig({
         mitglieder: page('mitglieder.html'),
         archiv: page('archiv.html'),
         stueck: page('stueck.html'),
+        impressum: page('impressum.html'),
         admin: page('admin.html'),
       },
     },
