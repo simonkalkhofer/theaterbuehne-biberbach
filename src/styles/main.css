@@ -1303,6 +1303,16 @@ html.curtain-in::after {
   list-style: none;
 }
 
+/* Impressum unter „Kontakt“ */
+.site-footer ul + h2 {
+  margin-top: 1.75rem;
+}
+
+.site-footer address {
+  font-style: normal;
+  overflow-wrap: anywhere;
+}
+
 .site-footer li + li {
   margin-top: 0.4rem;
 }
